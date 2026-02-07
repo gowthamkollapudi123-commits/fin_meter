@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "351706371269",
+    "project_id": "finmeter-4aaa0",
+    "storage_bucket": "finmeter-4aaa0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:351706371269:android:9b7607443d5b26dbbbccac",
+        "android_client_info": {
+          "package_name": "com.example.fin_meter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsF-HK-774yQmONZZnWqqBTMoWwR6tUwQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
